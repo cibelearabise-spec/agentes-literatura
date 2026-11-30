@@ -178,3 +178,15 @@ Nenhum artigo novo desde a última execução.
 - **Bidirectional Interplay Between the Skin Microbiota and the Host: An EAACI Task Force Report.**
   Callewaert C, Spacova I, Minnebo Y et al. — Allergy, 2026
   https://pubmed.ncbi.nlm.nih.gov/43049533/ · DOI: 10.1111/all.70564
+
+## Rodada — 2026-11-30 22:08
+
+2 artigo(s) novo(s):
+
+- **Microbial metabolites at the skin interface: mechanisms, biomarkers and translational strategies.**
+  El-Sehrawy AAMA, AlAdwan S, Khalima S et al. — Future microbiology, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43094135/ · DOI: 10.1080/17460913.2026.2767503
+
+- **Staphylococcus epidermidis M2024 attenuates MC903-induced atopic dermatitis-like skin inflammation in association with indole metabolites and AhR-related signaling.**
+  Mi J, He Y, Yang T et al. — International immunopharmacology, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43077898/ · DOI: 10.1016/j.intimp.2026.117692

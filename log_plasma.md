@@ -101,3 +101,12 @@ Nenhum preprint novo desde a última execução.
 ## Rodada — 2026-11-23 20:58
 
 Nenhum preprint novo desde a última execução.
+
+## Rodada — 2026-11-30 22:08
+
+1 preprint(s) novo(s):
+
+- **Annular-curvature effects on high-frequency azimuthal fluctuations in 3D PIC simulations of Hall-thruster plasmas**
+  Yingjie Chen, Yinjian Zhao — arXiv, 2026-11-24
+  https://arxiv.org/abs/2611.32385v1
+  _Azimuthal instabilities and associated plasma fluctuations play an important role in anomalous cross-field electron transport in Hall thrusters. Kinetic studies often approximate the annular discharge using local Cartesian domains, but the influence of the neglected curvature on …_

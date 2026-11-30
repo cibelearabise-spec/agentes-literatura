@@ -202,3 +202,31 @@ Nenhum artigo novo desde a última execução.
 ## Rodada — 2026-11-23 20:57
 
 Nenhum artigo novo desde a última execução.
+
+## Rodada — 2026-11-30 22:08
+
+6 artigo(s) novo(s):
+
+- **Comparative dimensional stability and biomechanics of four clear aligner materials post-thermoforming.**
+  Wang CW, Hsu SK, Fuh LJ et al. — Journal of the mechanical behavior of biomedical materials, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43103331/ · DOI: 10.1016/j.jmbbm.2026.107734
+
+- **Resin composites for clear aligner attachments: staining resistance, whitening response, and degree of conversion.**
+  Rodrigues RJG, Hutemma VH, Pizzanelli GG et al. — Clinical oral investigations, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43083942/ · DOI: 10.1007/s00784-026-07301-z
+
+- **Locally non-uniform thickness clear aligners for reducing tipping tendency during incisor retraction: A finite element study.**
+  Zhang K, Kim HJ, Park HS — Korean journal of orthodontics, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43080200/ · DOI: 10.4041/kjod25.379
+
+- **Planned expansion and predictability with Invisalign: A systematic review, meta-analysis, and meta-regression.**
+  Lin Y, Luo Z, Ma R et al. — Korean journal of orthodontics, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43080199/ · DOI: 10.4041/kjod25.349
+
+- **Treatment of Class III malocclusion with clear aligners and buccal shelf mini-implants: A finite element study.**
+  Hasan LA, Al-Khatib AR, Alrawi MNA et al. — Journal of the World federation of orthodontists, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43078765/ · DOI: 10.1016/j.ejwf.2026.10.003
+
+- **Beyond clear aligners: A lifecycle framework for micro- and nanoplastic exposure in orthodontics: A narrative review.**
+  Firinciogullari EC, Vaiid N, Yadav S et al. — Journal of the World federation of orthodontists, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43073142/ · DOI: 10.1016/j.ejwf.2026.10.006
