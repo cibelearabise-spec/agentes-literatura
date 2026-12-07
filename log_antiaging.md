@@ -2750,3 +2750,247 @@ Nenhum artigo novo desde a última execução.
 - **Rejuvenation Potential of Developmental Genes Downregulated in Aging.**
   Min B, Nam J, Choi M et al. — International journal of stem cells, 2026
   https://pubmed.ncbi.nlm.nih.gov/42264963/ · DOI: 10.15283/ijsc25144
+
+## Rodada — 2026-12-07 22:37
+
+60 artigo(s) novo(s):
+
+- **Synergistic Effects of P-TIOX and Tixel: A Split-Face, Prospective Study.**
+  Tran T, Agarwala S, Lee KC — Lasers in surgery and medicine, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43147118/ · DOI: 10.1002/lsm.70235
+
+- **Oxidative Stress and Skin Ageing Research: A Comprehensive Bibliometric Study on Scientific Output, Collaborative Networks and Emerging Frontiers.**
+  Hu Y, Liu S, Ma G et al. — Clinical, cosmetic and investigational dermatology, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43146307/ · DOI: 10.2147/CCID.S643976
+
+- **Carrier Systems Combined with Local Physical Therapies for Skin Photoaging: Delivery Mechanisms, Clinical Evidence, and a Safety Evaluation Framework.**
+  Bai J, Wang X, Dong Q et al. — Drug design, development and therapy, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43146090/ · DOI: 10.2147/DDDT.S648583
+
+- **The Protective Metabolite-Gut Barrier-Senescence Axis in Aging: Mechanisms and Postbiotic Interventions.**
+  Lin Z, Li R, Chen Y et al. — Cell biochemistry and function, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43145970/ · DOI: 10.1002/cbf.70356
+
+- **High-Sugar Diet: A Multi-Organ Contributor to Metabolic Dysfunction and Age-Related Diseases.**
+  Qian K, Wu T, Yu K et al. — Molecular nutrition & food research, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43145697/ · DOI: 10.1002/mnfr.70647
+
+- **Aging-Associated Lipid Accumulation Programs LDAM Immunosuppression Via BATF LLPS to Limit GBM Immunotherapy Response.**
+  Zeng J, Ye H, Xiong Z et al. — Advanced science (Weinheim, Baden-Wurttemberg, Germany), 2026
+  https://pubmed.ncbi.nlm.nih.gov/43145022/ · DOI: 10.1002/advs.79166
+
+- **Recombinant type III collagen attenuates UVA-induced photoaging-associated cellular responses in human dermal fibroblasts with involvement of NRF2, MAPK/AP-1 and TGF-β/Smad signaling.**
+  Liu F, Wang Q, Liu H et al. — In vitro cellular & developmental biology. Animal, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43143488/ · DOI: 10.1007/s11626-026-01268-7
+
+- **Unveiling the Clinical and Molecular Complexity of Two Rare Corticotroph Pituitary Tumors Through Single Cell Transcriptomic Analysis.**
+  Gonzalez-Serrano MJ, Noemi-Torres I, Haro MFM et al. — Archives of medical research, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43142854/ · DOI: 10.1016/j.arcmed.2026.103565
+
+- **Targeting MTH1 sensitizes non-small cell lung cancer cells to cisplatin by promoting cellular senescence.**
+  Jin Z, Cai G, Zhang W et al. — Translational cancer research, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43141096/ · DOI: 10.21037/tcr-2026-1535
+
+- **Senolytic treatment improves islet transplantation outcomes in preclinical models of diabetes.**
+  Iwasaki K, Carapeto P, Hollister-Lock J et al. — Nature metabolism, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43139846/ · DOI: 10.1038/s42255-026-01667-w
+
+- **The Role of Iron in Ischemia-Reperfusion Injury: Underlying Mechanisms and Therapeutic Targets in Kidney Transplantation.**
+  Couceiro C, Manonelles A, Maus M et al. — American journal of transplantation : official journal of the American Society of Transplantation and the American Society of Transplant Surgeons, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43139209/ · DOI: 10.1016/j.ajt.2026.11.021
+
+- **Targeting Cellular Pseudo-Senescence to Overcome PARP inhibitors Resistance in BRCA1-Mutated Breast Cancer.**
+  Tian Z, Chatla S, Indulkar S et al. — Cancer letters, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43139121/ · DOI: 10.1016/j.canlet.2026.219029
+
+- **Senolytic UBX1325 (foselutoclax) in diabetic macular edema: the ASPIRE phase 2b trial.**
+  Sapieha P, Grossi F, Klier S et al. — Aging, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43139071/ · DOI: 10.18632/aging.206441
+
+- **Ex vivo dual hypothermic oxygenated perfusion modulates preservation-associated cellular stress and senescence-related marker expression in a swine model simulating donation following brain death.**
+  Migita K, Soyama A, Yoshimoto S et al. — PloS one, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43138352/ · DOI: 10.1371/journal.pone.0364270
+
+- **Trimethylamine N-oxide is elevated in cirrhosis and induces hepatocyte stress responses.**
+  Sun R, Ma J, Li Y et al. — PloS one, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43138198/ · DOI: 10.1371/journal.pone.0364077
+
+- **Abstract Supplement: Basic Science and Pathogenesis.**
+  Hugo C, Wang S, Li B et al. — Alzheimer's & dementia : the journal of the Alzheimer's Association, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43137455/ · DOI: 10.1002/alz71965_001331
+
+- **Abstract Supplement: Basic Science and Pathogenesis.**
+  Fancy N, PatilStudent AA, Suka M et al. — Alzheimer's & dementia : the journal of the Alzheimer's Association, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43137416/ · DOI: 10.1002/alz71965_005738
+
+- **Abstract Supplement: Basic Science and Pathogenesis.**
+  Thakur H, Kadian M — Alzheimer's & dementia : the journal of the Alzheimer's Association, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43137009/ · DOI: 10.1002/alz71965_010984
+
+- **Abstract Supplement: Basic Science and Pathogenesis.**
+  Boyle R, Cousins KA, Xu H et al. — Alzheimer's & dementia : the journal of the Alzheimer's Association, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43136962/ · DOI: 10.1002/alz71965_009500
+
+- **Abstract Supplement: Basic Science and Pathogenesis.**
+  Yoon S, Song H, Kim SI et al. — Alzheimer's & dementia : the journal of the Alzheimer's Association, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43136788/ · DOI: 10.1002/alz71965_002523
+
+- **Abstract Supplement: Basic Science and Pathogenesis.**
+  Coker MM, Gallego-Fabrega C, Bakare A et al. — Alzheimer's & dementia : the journal of the Alzheimer's Association, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43136656/ · DOI: 10.1002/alz71965_009558
+
+- **Abstract Supplement: Basic Science and Pathogenesis.**
+  Calle MT, Foster C, Clemons C et al. — Alzheimer's & dementia : the journal of the Alzheimer's Association, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43136629/ · DOI: 10.1002/alz71965_000757
+
+- **Abstract Supplement: Basic Science and Pathogenesis.**
+  Musi CA, O Connor A, Henderson J et al. — Alzheimer's & dementia : the journal of the Alzheimer's Association, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43136543/ · DOI: 10.1002/alz71965_003064
+
+- **Abstract Supplement: Basic Science and Pathogenesis.**
+  Devanney N, Shah S, Bons J et al. — Alzheimer's & dementia : the journal of the Alzheimer's Association, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43136363/ · DOI: 10.1002/alz71965_010800
+
+- **Abstract Supplement: Basic Science and Pathogenesis.**
+  Cox JEJ, Poljanska E, Wright Z et al. — Alzheimer's & dementia : the journal of the Alzheimer's Association, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43136287/ · DOI: 10.1002/alz71965_005422
+
+- **Circulating collagen type IV alpha 3 linked to epicardial adipose tissue senescence as a biomarker of atrial fibrillation: A cross-sectional study.**
+  Xue L, Zheng Y, Cao Z et al. — The Journal of international medical research, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43136083/ · DOI: 10.1177/03000605261510790
+
+- **The Translatome of Senescent Cells Revealed by Sequencing Actively Translated mRNAs.**
+  Kelsey MMG, Kalekar RL, Sedivy JM — Aging cell, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43136070/ · DOI: 10.1111/acel.70872
+
+- **Cigarette Smoking and Biological Aging: Molecular Mechanisms, Multi-System Phenotypes, and Biomarker Trajectories.**
+  Wang J, Hu W, Liang T et al. — Journal of biochemical and molecular toxicology, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43134031/ · DOI: 10.1002/jbt.71219
+
+- **IGFBP3 Promotes Diabetes Mellitus-Induced Erectile Dysfunction by Exacerbating Cavernous Endothelial Cell Senescence.**
+  Wu Y, Li G, Jiang L et al. — IUBMB life, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43133605/ · DOI: 10.1002/iub.70158
+
+- **The Roots of Heterogeneity in Mesenchymal Stem Cell Functional States and Strategies for Rejuvenation.**
+  Zhang H, Xi J, Bao S et al. — Current stem cell research & therapy, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43133123/ · DOI: 10.2174/011574888X519281261125155136
+
+- **Role of Nitrogen-containing Heterocyclic Scaffolds in Overcoming Resistance in Breast Cancer: An Update.**
+  Bank S, Das A, Jaitak V — Mini reviews in medicinal chemistry, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43133112/ · DOI: 10.2174/0113895575518933261122045031
+
+- **The Fumarate Paradox: Immunometabolic Signaling at the Crossroads of Cardioprotection and Cardiotoxicity.**
+  Santillo E, Morresi L, Scendoni P — Endocrine, metabolic & immune disorders drug targets, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43133105/ · DOI: 10.2174/0118715303534285261126112842
+
+- **Combination of Recombinant Type III Humanized Collagen Solution for Injection and Radiofrequency Microneedling for Facial Skin Photoaging: An Exploratory Split-Face Case Series.**
+  Li X, Wang Y, Chen L et al. — Dermatology and therapy, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43133100/ · DOI: 10.1007/s13555-026-01986-6
+
+- **Contact-dependent intercellular dTMP transfer sustains tumor cell proliferation.**
+  Siddiqui MA, Rømer AMA, Ramesh V et al. — Nature cancer, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43132926/ · DOI: 10.1038/s43018-026-01292-2
+
+- **Nucleic acid therapeutics in aging biology: From molecular targets to clinical translation.**
+  Han J, Kim Y, Byeon Y et al. — Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43131689/ · DOI: 10.1016/j.biopha.2026.120091
+
+- **CSF-1 inhibits senescence and scarring in injured prematurely aged kidneys by reversing senescence-induced loss of macrophage MerTK.**
+  Reck M, Campbell RA, Di Carmine S et al. — Cell reports, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43131114/ · DOI: 10.1016/j.celrep.2026.118405
+
+- **Angiotensin Signaling in Astrocytes: Mechanisms, Disease Relevance, and Therapeutic Potential.**
+  Márquez Cadena MP, Corbalán GE, Rossi A et al. — Neurochemical research, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43130918/ · DOI: 10.1007/s11064-026-04971-9
+
+- **Conditional TERT Expression Protects OA-Driven Cartilage Degeneration Through Dual Anti-Senescence and Chondroprotective Effects.**
+  Fissoun C, Villaverde M, Zhao J et al. — Aging cell, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43128035/ · DOI: 10.1111/acel.70865
+
+- **The senescence-herpesvirus axis: Cell-state control of viral susceptibility, persistence, reactivation and tissue pathology.**
+  Isiaka ID, Omodiminiyi OE, Afolabi PD et al. — International reviews of immunology, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43128001/ · DOI: 10.1080/08830185.2026.2768847
+
+- **Immunometabolic Dysfunction and Psychological Burden in Virally Suppressed HIV: Pathways to Premature Immune Aging.**
+  Chan ASW — Immunity, inflammation and disease, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43127947/ · DOI: 10.1002/iid3.70630
+
+- **Muscle acidification links excessive exercise to senescence-associated phenotypes across organs.**
+  Guo Y, Liu Y, Peng H et al. — Cell metabolism, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43126135/ · DOI: 10.1016/j.cmet.2026.11.005
+
+- **BMP4 in lung adenocarcinoma bone metastasis: An exploratory study.**
+  Li M, Xu Y, Li S et al. — Biomolecules & biomedicine, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43125645/ · DOI: 10.17305/bb.2026.15070
+
+- **Real-World Use of Combination Antioxidant CE Ferulic Serum and Advanced RGN-6 Exosome Cream in Peri-Aesthetic Procedures.**
+  Alexis A, Beleznay K, Brieva P et al. — Journal of drugs in dermatology : JDD, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43123810/ · DOI: 10.36849/JDD.946311
+
+- **mTOR Inhibitors for Healthspan Extension: A Meta-Analysis of Randomized Trials.**
+  Fonseca LO, Kuceki G, Li SWR et al. — Journal of drugs in dermatology : JDD, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43123800/ · DOI: 10.36849/JDD.10010
+
+- **Machine Learning Models for Biological Age Estimation From Routine Blood Biomarkers: Systematic Review and Quality Assessment.**
+  Agrawal S, Makuch S, Swadźba J — Journal of medical Internet research, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43123756/ · DOI: 10.2196/107121
+
+- **MicroRNA regulation of cancer hallmarks in hepatocellular carcinoma: A review.**
+  Kubar YD, Cevik D — Biomolecules & biomedicine, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43123557/ · DOI: 10.17305/bb.2026.15145
+
+- **Fibrillin-1 and asprosin in kidney disease: from extracellular matrix remodeling to metabolic and tubular injury.**
+  Afsar B, Afsar RE — Molecular biology reports, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43123257/ · DOI: 10.1007/s11033-026-13238-z
+
+- **Ovarian steroidogenesis before and beyond the follicle: a cross-species review.**
+  Mermin-Bunnell A, Pepin D — Biology of reproduction, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43122984/ · DOI: 10.1093/biolre/ioag263
+
+- **Epigenetic-mediated transcriptome analysis in primary Sjogren's disease reveals new cellular pathways.**
+  Jasrotia RS, Drel V, Varadarajan SN et al. — Rheumatology (Oxford, England), 2026
+  https://pubmed.ncbi.nlm.nih.gov/43122951/ · DOI: 10.1093/rheumatology/keag679
+
+- **ISM1 is an antisenescence factor that inhibits genotoxic stress-induced premature senescence.**
+  Cao C, Lin X, Lin X et al. — The FEBS journal, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43122322/ · DOI: 10.1111/febs.70807
+
+- **Phytochemicals in Skin Photoaging: Mechanistic and Translational Insights From Preclinical and Clinical Studies.**
+  Bereda G, Ahamad J — FASEB bioAdvances, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43121887/ · DOI: 10.1096/fba.2026-00205
+
+- **Extracellular Vesicles Isolated From hTERT-Immortalized Adipose-Derived Stem Cells Retained Full Physical Characteristics, Molecular Cargo and Anti-Aging Bioactivities.**
+  Vu DM, Phung PM, Le H et al. — Journal of extracellular biology, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43121279/ · DOI: 10.1002/jex2.70205
+
+- **FHL1 restrains cellular senescence partly by rescuing ENO1-related mitochondrial dysfunction.**
+  Zhao H, Yan Q, Yuan H et al. — Free radical biology & medicine, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43119046/ · DOI: 10.1016/j.freeradbiomed.2026.11.048
+
+- **Leucine-rich alpha-2-glycoprotein 1 in skin diseases: molecular mechanisms, biomarker potential, and clinical implications.**
+  Shang L, Zhang D, Zhuo F — Molecular biology reports, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43117590/ · DOI: 10.1007/s11033-026-13209-4
+
+- **CO2 Laser Resurfacing Remodels Senescence at Single-Cell Resolution: A Pilot Study.**
+  Yu GT, Lin RJ, Purushothaman KR et al. — Dermatologic surgery : official publication for American Society for Dermatologic Surgery [et al.], 2026
+  https://pubmed.ncbi.nlm.nih.gov/43116936/ · DOI: 10.1097/DSS.0000000000005490
+
+- **Reframing the prevention of preterm birth: Definitions, timing and the components of a better therapeutic framework.**
+  Kammala AK, Messiah C, Helmer H et al. — The Journal of physiology, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43116865/ · DOI: 10.1113/JP292047
+
+- **Stem Cells in the Aging Joint: Biological Mechanisms and Regenerative Therapeutic Potential.**
+  Khatami SH, Gouhari F, Heidari P et al. — Stem cells and development, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43114755/ · DOI: 10.1177/15473287261511822
+
+- **A Covalently Self-Assembled Nanocollagen Implant with High Stability and Bioactivity for Aging Skin Rejuvenation.**
+  Ling B, Wang Y, Wang Q et al. — ACS applied bio materials, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43114717/ · DOI: 10.1021/acsabm.6c02062
+
+- **Metabolic and epigenetic reprogramming of dendritic cell senescence and tolerogenic function to boost tumor immunity and immunotherapy.**
+  Liu X, Zhang Y, Zhao L et al. — Cell reports. Medicine, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43112832/ · DOI: 10.1016/j.xcrm.2026.103182
+
+- **Polyphenol-rich foods and healthy ageing: an exploratory bibliometric mapping and narrative synthesis of molecular pathways.**
+  Hastaoglu F, de Pascual-Teresa S — Food & function, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43111564/ · DOI: 10.1039/d6fo04026h

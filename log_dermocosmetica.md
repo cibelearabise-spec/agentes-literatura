@@ -190,3 +190,27 @@ Nenhum artigo novo desde a última execução.
 - **Staphylococcus epidermidis M2024 attenuates MC903-induced atopic dermatitis-like skin inflammation in association with indole metabolites and AhR-related signaling.**
   Mi J, He Y, Yang T et al. — International immunopharmacology, 2026
   https://pubmed.ncbi.nlm.nih.gov/43077898/ · DOI: 10.1016/j.intimp.2026.117692
+
+## Rodada — 2026-12-07 22:37
+
+5 artigo(s) novo(s):
+
+- **Anti-melanoma Activity of Human Skin Microbiota-derived Postbiotics Through Bax:Bcl-2-mediated Apoptosis.**
+  Taliboglu S, Özeren MS, Kiran F — Acta dermato-venereologica, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43114665/ · DOI: 10.2340/actadv.v106.adv-2026-0412
+
+- **Topical maltotetraose alleviates chronic pruritus by restoring skin barrier function and cutaneous homeostasis in C57BL/6J mice.**
+  Gao F, Feng R, Kong H et al. — Food research international (Ottawa, Ont.), 2026
+  https://pubmed.ncbi.nlm.nih.gov/42914332/ · DOI: 10.1016/j.foodres.2026.120603
+
+- **Multi-omics analysis of transcriptomics and proteomics to provide mechanistic insights into the effects of camellia oil in alleviating xerosis cutis.**
+  Li A, Jiang Q, Fang TH et al. — Biochemistry and biophysics reports, 2026
+  https://pubmed.ncbi.nlm.nih.gov/42819367/ · DOI: 10.1016/j.bbrep.2026.102813
+
+- **Enzymatic glycosylation of rooibos plant extract to improve stability of active compounds.**
+  Dulau V, Morel S, Chaisemartin L et al. — Bioresource technology, 2026
+  https://pubmed.ncbi.nlm.nih.gov/42567286/ · DOI: 10.1016/j.biortech.2026.135581
+
+- **Postbiotics as Emerging Therapeutics for Allergic Diseases: A Novel Approach Beyond Live Biologics.**
+  El-Sehrawy AAMA, Farhan AF, Alghamdi MA et al. — Probiotics and antimicrobial proteins, 2026
+  https://pubmed.ncbi.nlm.nih.gov/42397540/ · DOI: 10.1007/s12602-026-11108-5

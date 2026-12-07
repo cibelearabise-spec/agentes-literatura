@@ -110,3 +110,17 @@ Nenhum preprint novo desde a última execução.
   Yingjie Chen, Yinjian Zhao — arXiv, 2026-11-24
   https://arxiv.org/abs/2611.32385v1
   _Azimuthal instabilities and associated plasma fluctuations play an important role in anomalous cross-field electron transport in Hall thrusters. Kinetic studies often approximate the annular discharge using local Cartesian domains, but the influence of the neglected curvature on …_
+
+## Rodada — 2026-12-07 22:37
+
+2 preprint(s) novo(s):
+
+- **Fast Fuel-Optimal Control of Linear Systems with Multiple Impulsive and Low-Thrust Actuators**
+  Matthew Hunter, Simone D'Amico — arXiv, 2026-12-04
+  https://arxiv.org/abs/2612.06737v1
+  _This paper presents a fast, novel algorithm for multi-actuator optimal control of Linear Time-Variant (LTV) systems over a finite control horizon with magnitude constraints. The approach poses both impulsive and continuous control actions in identical dynamic models to accommodat…_
+
+- **Decentralized Formation Control with Differential Drag for Close-Proximity Satellite Clusters**
+  Patrick McKeen, Zachary Manchester — arXiv, 2026-11-30
+  https://arxiv.org/abs/2611.40446v1
+  _Building on the 81-satellite orbital AI concept of Aguera y Arcas et al. (2025), we develop a stationkeeping budget, passive-safety characterization, and decentralized control architecture for a cluster at 650 km in sun-synchronous orbit with 100-200 m separations. Each satellite…_
