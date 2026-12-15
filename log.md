@@ -270,3 +270,7 @@ Nenhum artigo novo desde a última execução.
 - **Factors Associated With Maxillary Incisor Crown Torque Expression in Non-Extraction Clear Aligner Treatment.**
   Miao Z, Li M, Zheng H et al. — Orthodontics & craniofacial research, 2026
   https://pubmed.ncbi.nlm.nih.gov/42210733/ · DOI: 10.1111/ocr.70149
+
+## Rodada — 2026-12-15 06:17
+
+Nenhum artigo novo desde a última execução.

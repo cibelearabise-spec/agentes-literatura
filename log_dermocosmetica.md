@@ -214,3 +214,11 @@ Nenhum artigo novo desde a última execução.
 - **Postbiotics as Emerging Therapeutics for Allergic Diseases: A Novel Approach Beyond Live Biologics.**
   El-Sehrawy AAMA, Farhan AF, Alghamdi MA et al. — Probiotics and antimicrobial proteins, 2026
   https://pubmed.ncbi.nlm.nih.gov/42397540/ · DOI: 10.1007/s12602-026-11108-5
+
+## Rodada — 2026-12-15 06:18
+
+1 artigo(s) novo(s):
+
+- **The Skin and Gut Microbiome in Rosacea: Emerging Evidence for a Central Role in Pathogenesis and Therapy.**
+  Dréno B — Clinical, cosmetic and investigational dermatology, 2026
+  https://pubmed.ncbi.nlm.nih.gov/43180769/ · DOI: 10.2147/CCID.S655862

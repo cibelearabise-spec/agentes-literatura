@@ -124,3 +124,12 @@ Nenhum preprint novo desde a última execução.
   Patrick McKeen, Zachary Manchester — arXiv, 2026-11-30
   https://arxiv.org/abs/2611.40446v1
   _Building on the 81-satellite orbital AI concept of Aguera y Arcas et al. (2025), we develop a stationkeeping budget, passive-safety characterization, and decentralized control architecture for a cluster at 650 km in sun-synchronous orbit with 100-200 m separations. Each satellite…_
+
+## Rodada — 2026-12-15 06:18
+
+1 preprint(s) novo(s):
+
+- **Perturbed Low-Thrust Transfers with Gauged Orbital Elements**
+  Pini Gurfil — arXiv, 2026-12-08
+  https://arxiv.org/abs/2612.12976v1
+  _Low-thrust orbital transfers in a perturbed environment are commonly formulated with osculating elements, either classical or equinoctial, requiring controllers to dominate, average, or otherwise accommodate perturbation-induced effects. Yet no general analytical framework has ex…_
